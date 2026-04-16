@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="hu">
+<head>
+  <meta charset="UTF-8">
+  <title>Album Kvíz</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Találd ki az albumot!</h1>
+
+  <div id="quiz">
+    <img id="cover" src="" alt="album cover">
+    <input type="text" id="answer" placeholder="Album neve...">
+    <button onclick="checkAnswer()">Ellenőrzés</button>
+    <p id="result"></p>
+  </div>
+
+  <div id="game" style="display:none;">
+    <h2>Mini game – Kerüld ki!</h2>
+    <p>Pont: <span id="score">0</span> / <span id="required">0</span></p>
+
+    <div id="gameArea">
+      <div id="player"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
